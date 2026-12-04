@@ -26,29 +26,19 @@
 
 ## Projects
 
-### [Yapper](https://github.com/arturmarton/yapper)
+![Anydock](https://artur-banner-generator.vercel.app/?project=anydock&version=v0.0.1)
 
-A conversational voice companion designed to always have something to say.
+![Music Organizer](https://artur-banner-generator.vercel.app/?project=music-organizer&version=v0.1.0)
 
-[![Yapper banner](./assets/projects/yapper.png)](https://github.com/arturmarton/yapper)
+![Nymph](https://artur-banner-generator.vercel.app/?project=nymph&version=v0.0.2)
 
-### [Equilibrater](https://equilibrater.ro/)
+![EquilibraTer](https://artur-banner-generator.vercel.app/?project=equilibrater&version=v2.0.1)
 
-A showcase website for Equilibrater.
+![Yapper](https://artur-banner-generator.vercel.app/?project=yapper&version=v0.0.1)
 
-[![Equilibrater banner](./assets/projects/equilibrater.png)](https://equilibrater.ro/)
+![Banner Generator](https://artur-banner-generator.vercel.app/?project=banner-generator&version=v0.1.0)
 
-### [Console Buddy](#)
-
-AI lights technician for concerts
-
-[![ConsoleBuddy banner](./assets/projects/consolebuddy.png)](#)
-
-### [Nymph RP](#)
-
-A specialized chat for multi characters roleplay.
-
-[![Nymph RP banner](./assets/projects/nymph-rp.png)](#)
+![ConsoleBuddy](https://artur-banner-generator.vercel.app/?project=console-buddy&version=v0.0.1)
 
 ---
 
