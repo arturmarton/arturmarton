@@ -26,19 +26,19 @@
 
 ## Projects
 
-![Anydock](https://artur-banner-generator.vercel.app/?project=anydock&version=v0.0.1)
+![Anydock](https://artur-banner-generator.vercel.app/?project=anydock)
 
-![Music Organizer](https://artur-banner-generator.vercel.app/?project=music-organizer&version=v0.1.0)
+![Music Organizer](https://artur-banner-generator.vercel.app/?project=music-organizer)
 
-![Nymph](https://artur-banner-generator.vercel.app/?project=nymph&version=v0.0.2)
+![Nymph](https://artur-banner-generator.vercel.app/?project=nymph)
 
-![EquilibraTer](https://artur-banner-generator.vercel.app/?project=equilibrater&version=v2.0.1)
+![EquilibraTer](https://artur-banner-generator.vercel.app/?project=equilibrater)
 
-![Yapper](https://artur-banner-generator.vercel.app/?project=yapper&version=v0.0.1)
+![Yapper](https://artur-banner-generator.vercel.app/?project=yapper)
 
-![Banner Generator](https://artur-banner-generator.vercel.app/?project=banner-generator&version=v0.1.0)
+![Banner Generator](https://artur-banner-generator.vercel.app/?project=banner-generator)
 
-![ConsoleBuddy](https://artur-banner-generator.vercel.app/?project=console-buddy&version=v0.0.1)
+![ConsoleBuddy](https://artur-banner-generator.vercel.app/?project=console-buddy)
 
 ---
 
