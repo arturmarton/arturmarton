@@ -36,7 +36,7 @@
 
 ![Yapper](https://artur-banner-generator.vercel.app/?project=yapper)
 
-![Banner Generator](https://artur-banner-generator.vercel.app/?project=banner-generator)
+![CaliWhatsapp](https://artur-banner-generator.vercel.app/?project=cali-whatsapp)
 
 ![ConsoleBuddy](https://artur-banner-generator.vercel.app/?project=console-buddy)
 
